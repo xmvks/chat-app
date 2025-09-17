@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/chat-app/static/css/main.e6c13ad2.css",
-    "main.js": "/chat-app/static/js/main.c284f615.js",
+    "main.js": "/chat-app/static/js/main.a532880a.js",
     "index.html": "/chat-app/index.html",
     "main.e6c13ad2.css.map": "/chat-app/static/css/main.e6c13ad2.css.map",
-    "main.c284f615.js.map": "/chat-app/static/js/main.c284f615.js.map"
+    "main.a532880a.js.map": "/chat-app/static/js/main.a532880a.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.c284f615.js"
+    "static/js/main.a532880a.js"
   ]
 }
